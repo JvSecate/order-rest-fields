@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Order REST Fields
  * Description: Exposes Brazilian checkout fields (CPF, CNPJ, person type, number, neighborhood, cellphone) in the WooCommerce REST API order and customer responses, so ERPs and other integrations can read them.
- * Version: 0.1.0
+ * Version: 0.2.0
  * Author: Jv Secate
  * Requires at least: 6.0
  * Requires PHP: 8.0
@@ -12,7 +12,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ORDER_REST_FIELDS_VERSION', '0.1.0' );
+define( 'ORDER_REST_FIELDS_VERSION', '0.2.0' );
+
+require_once __DIR__ . '/includes/shipping-alias.php';
 
 /**
  * Fields exposed per address type.
