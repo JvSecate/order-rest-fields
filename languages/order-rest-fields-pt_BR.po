@@ -1,0 +1,35 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Order REST Fields 0.3.0\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Track"
+msgstr "Rastrear"
+
+msgid "Tracking code:"
+msgstr "Código de rastreio:"
+
+msgid "Track my order"
+msgstr "Rastrear meu pedido"
+
+msgid "Tracking code"
+msgstr "Código de rastreio"
+
+msgid "Sent to the customer when the tracking code is added to the order."
+msgstr "Enviado ao cliente quando o código de rastreio é adicionado ao pedido."
+
+msgid "Your order #{order_number} is on its way"
+msgstr "Seu pedido #{order_number} está a caminho"
+
+msgid "Track your order"
+msgstr "Acompanhe seu pedido"
+
+msgid "Hi %s,"
+msgstr "Olá, %s,"
+
+msgid "Your order #%s has been shipped. Use the code below to follow the delivery."
+msgstr "Seu pedido #%s foi enviado. Use o código abaixo para acompanhar a entrega."

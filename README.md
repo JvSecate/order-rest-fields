@@ -37,6 +37,18 @@ In Bling, add the alias as an ID Logístico on the matching service (Central de 
 
 Filters: `order_rest_fields_shipping_alias_skip` (method ids left unchanged), `order_rest_fields_shipping_alias_map` (me_service_id to method_id map) and `order_rest_fields_shipping_alias` (change the final alias).
 
+## Tracking code
+
+Bling writes the tracking code back to the order as a note like `Rastreamento: IME-6121526280220`. When that note is added the plugin:
+
+- saves the code on the order (`_tracking_code`);
+- sends the customer the "Tracking code" email once per code, with a button to the Melhor Envio tracking page (`https://melhorrastreio.com.br/rastreio/<code>`);
+- adds a "Track" button to Minha Conta > Pedidos and the code with a button to the order page.
+
+The email is a WooCommerce email (WooCommerce > Settings > Emails) and is listed in MultiMail, with the placeholders `{tracking_code}` and `{tracking_url}`. The email starts switched off, so its style can be set first. Switch it on in MultiMail ("Send this email") or in WooCommerce > Settings > Emails when MultiMail is not active. Turning it on also sends it for earlier orders that already have a tracking code, 20 orders every 30 seconds. The generic customer note email is not used. Orders whose note arrived before the plugin was active get the My Account link but no email.
+
+Filter: `order_rest_fields_tracking_url` changes the tracking page address.
+
 ## Filter
 
 - `order_rest_fields_map`: change which fields are exposed. Format: `array( 'billing' => array( 'response_key' => 'meta_suffix' ) )`.
